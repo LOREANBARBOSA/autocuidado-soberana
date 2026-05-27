@@ -390,6 +390,17 @@ async () => {
     )
     .value;
 
+  if(
+  !nome ||
+  !turma ||
+  !periodo
+){
+  alert(
+    "Preencha todos os campos."
+  );
+  return;
+}
+
   const ref =
     doc(
       db,
@@ -411,22 +422,26 @@ async () => {
   }
 
   await updateDoc(
-    ref,
-    {
-      nome,
-      turma,
-      periodo,
-      concluido:true
-    }
-  );
+  ref,
+  {
+    nome,
+    turma,
+    periodo,
+    concluido:true
+  }
+);
 
-  await addDoc(
-    collection(
-      db,
-      "mensagens"
-    ),
-    {
-      texto:
+mostrarNotificacao(
+  "🏆 Temos um vencedor!"
+);
+
+await addDoc(
+  collection(
+    db,
+    "mensagens"
+  ),
+  {
+    texto:
 `🏆 TEMOS UM VENCEDOR!
 
 Nome: ${nome}
@@ -434,14 +449,14 @@ Turma: ${turma}
 Período: ${periodo}
 
 Concluiu a Trilha do Autocuidado em Doenças Crônicas.`,
-      data:
-      Date.now()
-    }
-  );
+    data:
+    Date.now()
+  }
+);
 
-  alert(
-    "Parabéns! Você venceu."
-  );
+alert(
+  "Parabéns! Você venceu."
+);
 
 });
 
