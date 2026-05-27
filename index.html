@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Autocuidado em Doenças Crônicas</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+
+    <header>
+
+    <div class="bandeirinhas"></div>
+
+    <img
+        src="img/logo-soberana.png"
+        alt="Logo Soberana"
+        class="logo"
+    >
+
+    <h1>
+        AUTOCUIDADO EM DOENÇAS CRÔNICAS
+    </h1>
+
+    <p class="subtitulo">
+        Hipertensão • Diabetes • Adesão Terapêutica • Exercícios • Cuidados com Pés e Pele
+    </p>
+
+    <p class="saojoao">
+        🌽 São João da Saúde 🌽
+    </p>
+
+</header>
+
+</header>
+
+<main>
+
+<section class="intro">
+
+    <section class="barra-progresso">
+
+    <h3>Progresso da Trilha</h3>
+
+    <div class="progresso-fundo">
+
+        <div
+            id="barra"
+            class="progresso-preenchida"
+        ></div>
+
+    </div>
+
+    <span id="contador">
+        1 / 8
+    </span>
+
+</section>
+
+    <h2>Seminário Acadêmico</h2>
+
+    <p>
+        Pequenas ações diárias previnem grandes complicações.
+    </p>
+
+</section>
+
+<section class="progresso">
+
+    <h2>🧩 Trilha dos Enigmas</h2>
+
+    <div id="lista-enigmas">
+
+        <div class="enigma" data-enigma="1">
+            <h3>Enigma 1</h3>
+            <p>O cuidado começa com conhecimento.</p>
+            <span class="status">✅ Desbloqueado</span>
+        </div>
+
+        <div class="enigma bloqueado" data-enigma="2">
+            <h3>Enigma 2</h3>
+            <p>Este enigma ainda não foi desbloqueado.</p>
+            <span class="status">🔒 Bloqueado</span>
+        </div>
+
+        <div class="enigma bloqueado" data-enigma="3">
+            <h3>Enigma 3</h3>
+            <p>Este enigma ainda não foi desbloqueado.</p>
+            <span class="status">🔒 Bloqueado</span>
+        </div>
+
+        <div class="enigma bloqueado" data-enigma="4">
+            <h3>Enigma 4</h3>
+            <p>Este enigma ainda não foi desbloqueado.</p>
+            <span class="status">🔒 Bloqueado</span>
+        </div>
+
+        <div class="enigma bloqueado" data-enigma="5">
+            <h3>Enigma 5</h3>
+            <p>Este enigma ainda não foi desbloqueado.</p>
+            <span class="status">🔒 Bloqueado</span>
+        </div>
+
+        <div class="enigma bloqueado" data-enigma="6">
+            <h3>Enigma 6</h3>
+            <p>Este enigma ainda não foi desbloqueado.</p>
+            <span class="status">🔒 Bloqueado</span>
+        </div>
+
+        <div class="enigma bloqueado" data-enigma="7">
+            <h3>Enigma 7</h3>
+           <p>Este enigma ainda não foi desbloqueado.</p>
+            <span class="status">🔒 Bloqueado</span>
+        </div>
+
+        <div class="enigma bloqueado" data-enigma="8">
+            <h3>Enigma 8</h3>
+            <p>Este enigma ainda não foi desbloqueado.</p>
+            <span class="status">🔒 Bloqueado</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="modal-enigma" class="modal oculto">
+
+    <div class="modal-conteudo">
+
+        <h2 id="titulo-enigma"></h2>
+
+        <p>
+            Digite a palavra encontrada:
+        </p>
+
+        <input
+            type="text"
+            id="palavra"
+            placeholder="Digite a palavra-chave"
+        >
+
+        <button id="validar">
+            Validar
+        </button>
+
+        <button id="fechar">
+            Fechar
+        </button>
+
+    </div>
+
+</section>
+
+<section id="vencedor-box" class="oculto">
+
+    <h2>🏆 Você concluiu a trilha!</h2>
+
+    <input
+        type="text"
+        id="nome"
+        placeholder="Nome"
+    >
+
+    <input
+        type="text"
+        id="turma"
+        placeholder="Turma"
+    >
+
+    <input
+        type="text"
+        id="periodo"
+        placeholder="Período"
+    >
+
+    <button id="salvar-vencedor">
+        Finalizar
+    </button>
+
+</section>
+
+<section class="forum">
+
+    <h2>💬 Comunidade do Seminário</h2>
+
+    <div id="mensagens"></div>
+
+    <div class="enviar">
+
+        <input
+            type="text"
+            id="mensagem"
+            placeholder="Digite uma mensagem"
+        >
+
+        <button id="enviarMensagem">
+            Enviar
+        </button>
+
+    </div>
+
+</section>
+
+<section id="painel-vencedor">
+
+    <h2>🏆 Vencedor</h2>
+
+    <div id="dados-vencedor">
+
+        Nenhum vencedor ainda.
+
+    </div>
+
+</section>
+
+<div id="easter-egg" class="oculto">
+
+    <div class="egg-card">
+
+        <h3>
+            🏆 ENIGMA SECRETO DESBLOQUEADO
+        </h3>
+
+        <img
+            src="img/lorean.jpg"
+            alt="Lorean Barbosa"
+            class="foto-dev"
+        >
+
+        <h2>
+            LOREAN BARBOSA
+        </h2>
+
+        <div class="atributos">
+
+            <p><strong>Classe:</strong> 💻 Desenvolvedor</p>
+
+            <p><strong>Especialidade:</strong> 🚀 Transformar ideias em sistemas</p>
+
+            <p><strong>Projeto:</strong> 🧩 Trilha Digital do Autocuidado</p>
+
+            <p><strong>Habilidades:</strong></p>
+
+            <ul>
+                <li>⚡ HTML</li>
+                <li>⚡ CSS</li>
+                <li>⚡ JavaScript</li>
+                <li>⚡ Firebase</li>
+                <li>⚡ GitHub</li>
+            </ul>
+
+            <p class="raridade">
+                ⭐⭐⭐⭐⭐
+            </p>
+
+        </div>
+
+        <p class="frase">
+
+            "Pequenas linhas de código também transformam vidas."
+
+        </p>
+
+        <button id="fechar-egg">
+
+            Fechar
+
+        </button>
+
+    </div>
+
+</div>
+</main>
+
+<footer>
+
+    <h3>
+        Seminário Acadêmico
+    </h3>
+
+    <p>
+        Autocuidado em Doenças Crônicas:
+        Hipertensão e Diabetes
+    </p>
+
+    <p>
+        Pequenas ações diárias previnem grandes complicações.
+    </p>
+
+    <p class="credito">
+    Projeto digital desenvolvido por Lorean Barbosa • Faculdade Soberana Petrolina • 2026
+</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
