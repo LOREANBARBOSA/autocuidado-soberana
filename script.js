@@ -263,6 +263,12 @@ async () => {
       }
     );
 
+    mostrarNotificacao(
+  `🧩 Enigma ${
+    Number(enigmaAtual)+1
+  } desbloqueado!`
+);
+    
     alert(
       "Enigma desbloqueado!"
     );
